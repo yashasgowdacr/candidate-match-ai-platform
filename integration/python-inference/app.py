@@ -13,6 +13,7 @@ import joblib
 ROOT = Path(__file__).resolve().parents[2]
 MODEL_PATH = Path(os.environ.get("MODEL_PATH", ROOT / "models/final/primary_tfidf_logreg_frozen_baseline.joblib"))
 MAX_TEXT_LENGTH = int(os.environ.get("MAX_TEXT_LENGTH", "100000"))
+CORS_ORIGIN = os.environ.get("CORS_ORIGIN", "https://candidate-match-ai-platform.vercel.app")
 PIPELINE = None
 
 
@@ -86,8 +87,20 @@ class Handler(BaseHTTPRequestHandler):
         self.send_response(status)
         self.send_header("Content-Type", "application/json")
         self.send_header("Content-Length", str(len(raw)))
+        self.send_header("Access-Control-Allow-Origin", CORS_ORIGIN)
+        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+        self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
+        self.send_header("Vary", "Origin")
         self.end_headers()
         self.wfile.write(raw)
+
+    def do_OPTIONS(self):
+        self.send_response(204)
+        self.send_header("Access-Control-Allow-Origin", CORS_ORIGIN)
+        self.send_header("Access-Control-Allow-Headers", "Content-Type")
+        self.send_header("Access-Control-Allow-Methods", "GET, POST, OPTIONS")
+        self.send_header("Vary", "Origin")
+        self.end_headers()
 
     def do_GET(self):
         if self.path == "/health":
