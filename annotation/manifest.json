@@ -8,13 +8,11 @@
   "source_policy": "Do not modify raw datasets, frozen models, or historical experiment results.",
   "template": "annotation/templates/annotations.csv",
   "rubric": "ANNOTATION_PROTOCOL.md",
-  "reviewer_guide": "REVIEWER_GUIDE.md",
   "validator": "../scripts/validate_annotations.py",
   "allowed_suitability_labels": ["high", "medium", "low", "uncertain", "not_annotatable"],
   "required_independent_reviews": 2,
   "adjudication_required_for": ["disagreement", "uncertain", "not_annotatable", "conflict_of_interest", "incomplete_review"],
   "split_policy": "candidate_group_id and job_group_id must be disjoint across train/validation/test; strict test holds out both components.",
-  "synthetic_fixture": "synthetic/annotations_synthetic.csv",
   "rubric_revision": "proposal-v1.1-documentation-controls",
   "sampling_controls": {
     "frame_snapshot_required": true,
@@ -29,13 +27,7 @@
     "group_and_normalized_text_leakage_check_required": true,
     "calibration_material_excluded_from_evaluation": true
   },
-  "ai_technical_review": {
-    "report": "AI_TECHNICAL_REVIEW_REPORT.md",
-    "reviewed_at": "2026-11-29",
-    "verdict": "AI_REVIEW_CONDITIONALLY_ACCEPTABLE_FOR_EXPERT_REVIEW",
-    "approval_status_unchanged": true,
-    "domain_owner_approval_issued": false,
-    "real_labels_created": false,
-    "models_or_raw_data_modified": false
-  }
+  "approval_status_unchanged": true,
+  "domain_owner_approval_issued": false,
+  "real_labels_created": false
 }

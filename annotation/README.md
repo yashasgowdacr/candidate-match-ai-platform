@@ -1,8 +1,8 @@
 # Human annotation workflow
 
-This folder contains a proposed, human-reviewed data-collection workflow. It is intentionally separate from `dataset/raw`, `dataset/processed`, `models`, and historical reports. No authoritative labels have been collected here.
+This folder contains the retained annotation protocol and provenance manifest for the academic project. It is intentionally separate from `dataset/raw`, `dataset/processed`, `models`, and historical reports. No authoritative labels have been collected here, and the protocol is not an approval record.
 
-Start with [ANNOTATION_PROTOCOL.md](ANNOTATION_PROTOCOL.md), then use [REVIEWER_GUIDE.md](REVIEWER_GUIDE.md) and the CSV template. Obtain domain-owner approval for the rubric, reviewer qualifications, privacy handling, and split manifest before production collection. Keep independent reviews blinded and preserve original rows through adjudication.
+Start with [ANNOTATION_PROTOCOL.md](ANNOTATION_PROTOCOL.md). The manifest records the current proposal status, source policy, validation entry point, and unresolved limitations.
 
 Validate a file with:
 

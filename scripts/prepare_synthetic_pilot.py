@@ -74,7 +74,7 @@ def main():
         "pair_count": N_PAIRS, "assignment_row_count": len(rows),
         "seed": SEED, "sampling_frame": "synthetic://pilot/frame-v1",
         "sampling_frame_version": "synthetic-frame-v1",
-        "sampling_plan_version": "PILOT_SAMPLING_PLAN.md",
+        "sampling_plan_version": "annotation-v1",
         "rubric_version": RUBRIC, "annotation_batch_id": BATCH,
         "reviewer_assignments": ["reviewer-a", "reviewer-b"],
         "labels_prepopulated": False, "source_data_used": False,
