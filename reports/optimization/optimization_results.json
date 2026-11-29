@@ -1,0 +1,839 @@
+{
+  "protocol": {
+    "primary_data": "dataset\\processed\\primary_resume_posting_pairs.jsonl",
+    "train_rows": 13152,
+    "validation_rows": 1644,
+    "development_rows": 1644,
+    "heldout": "not referenced, read, inspected, or evaluated",
+    "auxiliary": "not used",
+    "random_seed": 42,
+    "selection_metric": "validation.f1_macro",
+    "development_use": "single post-selection confirmation"
+  },
+  "baseline_validation_f1": 0.6708,
+  "best": {
+    "config": {
+      "name": "word_1_2_min3_C2_l2",
+      "analyzer": "word",
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 3,
+      "max_df": 1.0,
+      "sublinear_tf": true,
+      "C": 2.0,
+      "penalty": "l2",
+      "solver": "lbfgs",
+      "class_weight": null
+    },
+    "status": "ok",
+    "fit_seconds": 35.205,
+    "feature_count": 50000,
+    "validation": {
+      "rows": 1644,
+      "accuracy": 0.677007299270073,
+      "precision_macro": 0.6740374932289727,
+      "recall_macro": 0.6755510254998708,
+      "f1_macro": 0.6745932829563626,
+      "classification_report": {
+        "high": {
+          "precision": 0.705244122965642,
+          "recall": 0.7195571955719557,
+          "f1-score": 0.7123287671232876,
+          "support": 542.0
+        },
+        "low": {
+          "precision": 0.7204116638078902,
+          "recall": 0.7407407407407407,
+          "f1-score": 0.7304347826086957,
+          "support": 567.0
+        },
+        "medium": {
+          "precision": 0.5964566929133859,
+          "recall": 0.5663551401869159,
+          "f1-score": 0.5810162991371045,
+          "support": 535.0
+        },
+        "accuracy": 0.677007299270073,
+        "macro avg": {
+          "precision": 0.6740374932289727,
+          "recall": 0.6755510254998708,
+          "f1-score": 0.6745932829563626,
+          "support": 1644.0
+        },
+        "weighted avg": {
+          "precision": 0.6750730284276842,
+          "recall": 0.677007299270073,
+          "f1-score": 0.675840896325002,
+          "support": 1644.0
+        }
+      }
+    }
+  },
+  "development_confirmation": {
+    "rows": 1644,
+    "accuracy": 0.6727493917274939,
+    "precision_macro": 0.6714868002157605,
+    "recall_macro": 0.6762995352027733,
+    "f1_macro": 0.6729550987407554,
+    "classification_report": {
+      "high": {
+        "precision": 0.6950354609929078,
+        "recall": 0.7025089605734767,
+        "f1-score": 0.6987522281639929,
+        "support": 558.0
+      },
+      "low": {
+        "precision": 0.6994633273703041,
+        "recall": 0.763671875,
+        "f1-score": 0.7301587301587301,
+        "support": 512.0
+      },
+      "medium": {
+        "precision": 0.6199616122840691,
+        "recall": 0.5627177700348432,
+        "f1-score": 0.5899543378995433,
+        "support": 574.0
+      },
+      "accuracy": 0.6727493917274939,
+      "macro avg": {
+        "precision": 0.6714868002157605,
+        "recall": 0.6762995352027733,
+        "f1-score": 0.6729550987407554,
+        "support": 1644.0
+      },
+      "weighted avg": {
+        "precision": 0.6702025403276727,
+        "recall": 0.6727493917274939,
+        "f1-score": 0.6705467172208733,
+        "support": 1644.0
+      }
+    }
+  },
+  "artifact": "models\\optimization\\primary_tfidf_logreg_optimized.joblib",
+  "experiments": [
+    {
+      "config": {
+        "name": "word_1_1_C0.5",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          1
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 0.5,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "status": "ok",
+      "fit_seconds": 10.077,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.6234793187347932,
+        "precision_macro": 0.6183941845696314,
+        "recall_macro": 0.6213747080852107,
+        "f1_macro": 0.618618712772301,
+        "classification_report": {
+          "high": {
+            "precision": 0.6420863309352518,
+            "recall": 0.6586715867158671,
+            "f1-score": 0.6502732240437158,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.6596774193548387,
+            "recall": 0.7213403880070547,
+            "f1-score": 0.6891322662173547,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.5534188034188035,
+            "recall": 0.48411214953271026,
+            "f1-score": 0.5164506480558325,
+            "support": 535.0
+          },
+          "accuracy": 0.6234793187347932,
+          "macro avg": {
+            "precision": 0.6183941845696314,
+            "recall": 0.6213747080852107,
+            "f1-score": 0.618618712772301,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.6192986301521654,
+            "recall": 0.6234793187347932,
+            "f1-score": 0.6201260213423385,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "word_1_2_C0.5",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 0.5,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "status": "ok",
+      "fit_seconds": 29.96,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.6417274939172749,
+        "precision_macro": 0.637162841509482,
+        "recall_macro": 0.6397968939883237,
+        "f1_macro": 0.6372623062089199,
+        "classification_report": {
+          "high": {
+            "precision": 0.670863309352518,
+            "recall": 0.6881918819188192,
+            "f1-score": 0.6794171220400729,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.6682847896440129,
+            "recall": 0.7283950617283951,
+            "f1-score": 0.6970464135021097,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.5723404255319149,
+            "recall": 0.502803738317757,
+            "f1-score": 0.5353233830845772,
+            "support": 535.0
+          },
+          "accuracy": 0.6417274939172749,
+          "macro avg": {
+            "precision": 0.637162841509482,
+            "recall": 0.6397968939883237,
+            "f1-score": 0.6372623062089199,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.6379121149980502,
+            "recall": 0.6417274939172749,
+            "f1-score": 0.6386054784377522,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "word_1_1_C2",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          1
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 2.0,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "status": "ok",
+      "fit_seconds": 12.665,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.6344282238442822,
+        "precision_macro": 0.6300713772594287,
+        "recall_macro": 0.6325795202272846,
+        "f1_macro": 0.630714564506362,
+        "classification_report": {
+          "high": {
+            "precision": 0.6360485268630849,
+            "recall": 0.6771217712177122,
+            "f1-score": 0.6559428060768543,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.7029360967184801,
+            "recall": 0.7178130511463845,
+            "f1-score": 0.7102966841186736,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.5512295081967213,
+            "recall": 0.502803738317757,
+            "f1-score": 0.5259042033235581,
+            "support": 535.0
+          },
+          "accuracy": 0.6344282238442822,
+          "macro avg": {
+            "precision": 0.6300713772594287,
+            "recall": 0.6325795202272846,
+            "f1-score": 0.630714564506362,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.6315151187861413,
+            "recall": 0.6344282238442822,
+            "f1-score": 0.6323710277171817,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "word_1_2_C2",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 2.0,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "status": "ok",
+      "fit_seconds": 32.849,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.6733576642335767,
+        "precision_macro": 0.6701803031052327,
+        "recall_macro": 0.6718559180350248,
+        "f1_macro": 0.6707880717976348,
+        "classification_report": {
+          "high": {
+            "precision": 0.7021660649819494,
+            "recall": 0.7177121771217713,
+            "f1-score": 0.7098540145985401,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.7174657534246576,
+            "recall": 0.7389770723104057,
+            "f1-score": 0.7280625543006082,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.5909090909090909,
+            "recall": 0.5588785046728972,
+            "f1-score": 0.574447646493756,
+            "support": 535.0
+          },
+          "accuracy": 0.6733576642335767,
+          "macro avg": {
+            "precision": 0.6701803031052327,
+            "recall": 0.6718559180350248,
+            "f1-score": 0.6707880717976348,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.6712368935817281,
+            "recall": 0.6733576642335767,
+            "f1-score": 0.6720692427463583,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "word_1_1_C8",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          1
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 8.0,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "status": "ok",
+      "fit_seconds": 13.781,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.6417274939172749,
+        "precision_macro": 0.6388661925007492,
+        "recall_macro": 0.6400290390680201,
+        "f1_macro": 0.6392388664496164,
+        "classification_report": {
+          "high": {
+            "precision": 0.6443661971830986,
+            "recall": 0.6752767527675276,
+            "f1-score": 0.6594594594594595,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.723404255319149,
+            "recall": 0.7195767195767195,
+            "f1-score": 0.7214854111405835,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.548828125,
+            "recall": 0.525233644859813,
+            "f1-score": 0.5367717287488061,
+            "support": 535.0
+          },
+          "accuracy": 0.6417274939172749,
+          "macro avg": {
+            "precision": 0.6388661925007492,
+            "recall": 0.6400290390680201,
+            "f1-score": 0.6392388664496164,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.640535120750728,
+            "recall": 0.6417274939172749,
+            "f1-score": 0.6409258698444946,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "word_1_2_C8",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 8.0,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "status": "ok",
+      "fit_seconds": 33.538,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.6757907542579076,
+        "precision_macro": 0.6746867379040763,
+        "recall_macro": 0.674537064660564,
+        "f1_macro": 0.6745688147601442,
+        "classification_report": {
+          "high": {
+            "precision": 0.7199248120300752,
+            "recall": 0.7066420664206642,
+            "f1-score": 0.7132216014897579,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.7179930795847751,
+            "recall": 0.7319223985890653,
+            "f1-score": 0.7248908296943232,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.5861423220973783,
+            "recall": 0.5850467289719626,
+            "f1-score": 0.5855940130963517,
+            "support": 535.0
+          },
+          "accuracy": 0.6757907542579076,
+          "macro avg": {
+            "precision": 0.6746867379040763,
+            "recall": 0.674537064660564,
+            "f1-score": 0.6745688147601442,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.6757223032645777,
+            "recall": 0.6757907542579076,
+            "f1-score": 0.6757128986926266,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "word_1_3_C2_l2",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          3
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 2.0,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "status": "ok",
+      "fit_seconds": 67.32,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.6721411192214112,
+        "precision_macro": 0.6688231470840167,
+        "recall_macro": 0.6704742287496058,
+        "f1_macro": 0.6693842563021484,
+        "classification_report": {
+          "high": {
+            "precision": 0.7032967032967034,
+            "recall": 0.7084870848708487,
+            "f1-score": 0.7058823529411765,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.7162162162162162,
+            "recall": 0.7477954144620811,
+            "f1-score": 0.731665228645384,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.5869565217391305,
+            "recall": 0.5551401869158878,
+            "f1-score": 0.5706051873198847,
+            "support": 535.0
+          },
+          "accuracy": 0.6721411192214112,
+          "macro avg": {
+            "precision": 0.6688231470840167,
+            "recall": 0.6704742287496058,
+            "f1-score": 0.6693842563021484,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.6698924251288579,
+            "recall": 0.6721411192214112,
+            "f1-score": 0.6707519435232291,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "word_1_2_min3_C2_l2",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 3,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 2.0,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "status": "ok",
+      "fit_seconds": 35.205,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.677007299270073,
+        "precision_macro": 0.6740374932289727,
+        "recall_macro": 0.6755510254998708,
+        "f1_macro": 0.6745932829563626,
+        "classification_report": {
+          "high": {
+            "precision": 0.705244122965642,
+            "recall": 0.7195571955719557,
+            "f1-score": 0.7123287671232876,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.7204116638078902,
+            "recall": 0.7407407407407407,
+            "f1-score": 0.7304347826086957,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.5964566929133859,
+            "recall": 0.5663551401869159,
+            "f1-score": 0.5810162991371045,
+            "support": 535.0
+          },
+          "accuracy": 0.677007299270073,
+          "macro avg": {
+            "precision": 0.6740374932289727,
+            "recall": 0.6755510254998708,
+            "f1-score": 0.6745932829563626,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.6750730284276842,
+            "recall": 0.677007299270073,
+            "f1-score": 0.675840896325002,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "word_1_2_max95_C2_l2",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_df": 0.95,
+        "sublinear_tf": true,
+        "C": 2.0,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "status": "ok",
+      "fit_seconds": 32.24,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.6763990267639902,
+        "precision_macro": 0.6735383658762834,
+        "recall_macro": 0.6749631360230924,
+        "f1_macro": 0.6740586799854041,
+        "classification_report": {
+          "high": {
+            "precision": 0.7090909090909091,
+            "recall": 0.7195571955719557,
+            "f1-score": 0.7142857142857143,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.7162393162393162,
+            "recall": 0.7389770723104057,
+            "f1-score": 0.7274305555555556,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.5952848722986247,
+            "recall": 0.5663551401869159,
+            "f1-score": 0.5804597701149425,
+            "support": 535.0
+          },
+          "accuracy": 0.6763990267639902,
+          "macro avg": {
+            "precision": 0.6735383658762834,
+            "recall": 0.6749631360230924,
+            "f1-score": 0.6740586799854041,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.6745209073690567,
+            "recall": 0.6763990267639902,
+            "f1-score": 0.6752688316024035,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "word_1_2_C2_l1_liblinear",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 2.0,
+        "penalty": "l1",
+        "solver": "liblinear",
+        "class_weight": null
+      },
+      "status": "failed",
+      "fit_seconds": 21.693,
+      "error": "ValueError: The 'liblinear' solver does not support multiclass classification (n_classes >= 3). Either use another solver or wrap the estimator in a OneVsRestClassifier to keep applying a one-versus-rest scheme."
+    },
+    {
+      "config": {
+        "name": "word_1_2_C2_l2_balanced",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 2.0,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": "balanced"
+      },
+      "status": "ok",
+      "fit_seconds": 30.074,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.6757907542579076,
+        "precision_macro": 0.6726690921380309,
+        "recall_macro": 0.6743049195808677,
+        "f1_macro": 0.673236393141881,
+        "classification_report": {
+          "high": {
+            "precision": 0.705244122965642,
+            "recall": 0.7195571955719557,
+            "f1-score": 0.7123287671232876,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.7167235494880546,
+            "recall": 0.7407407407407407,
+            "f1-score": 0.7285342584562012,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.596039603960396,
+            "recall": 0.5626168224299065,
+            "f1-score": 0.5788461538461539,
+            "support": 535.0
+          },
+          "accuracy": 0.6757907542579076,
+          "macro avg": {
+            "precision": 0.6726690921380309,
+            "recall": 0.6743049195808677,
+            "f1-score": 0.673236393141881,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.6736653012931368,
+            "recall": 0.6757907542579076,
+            "f1-score": 0.6744792023316182,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "word_1_2_C2_l2_no_sublinear",
+        "analyzer": "word",
+        "ngram_range": [
+          1,
+          2
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": false,
+        "C": 2.0,
+        "penalty": "l2",
+        "solver": "lbfgs",
+        "class_weight": null
+      },
+      "status": "ok",
+      "fit_seconds": 36.145,
+      "feature_count": 50000,
+      "validation": {
+        "rows": 1644,
+        "accuracy": 0.6545012165450121,
+        "precision_macro": 0.6509220561747158,
+        "recall_macro": 0.6527403522069637,
+        "f1_macro": 0.6515636200924988,
+        "classification_report": {
+          "high": {
+            "precision": 0.6613475177304965,
+            "recall": 0.6881918819188192,
+            "f1-score": 0.674502712477396,
+            "support": 542.0
+          },
+          "low": {
+            "precision": 0.7239583333333334,
+            "recall": 0.7354497354497355,
+            "f1-score": 0.7296587926509186,
+            "support": 567.0
+          },
+          "medium": {
+            "precision": 0.5674603174603174,
+            "recall": 0.5345794392523364,
+            "f1-score": 0.5505293551491819,
+            "support": 535.0
+          },
+          "accuracy": 0.6545012165450121,
+          "macro avg": {
+            "precision": 0.6509220561747158,
+            "recall": 0.6527403522069637,
+            "f1-score": 0.6515636200924988,
+            "support": 1644.0
+          },
+          "weighted avg": {
+            "precision": 0.6523880775250601,
+            "recall": 0.6545012165450121,
+            "f1-score": 0.6531813933093867,
+            "support": 1644.0
+          }
+        }
+      }
+    },
+    {
+      "config": {
+        "name": "char_3_5_C2_l2",
+        "analyzer": "char",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 2.0,
+        "penalty": "l2",
+        "solver": "liblinear",
+        "class_weight": null
+      },
+      "status": "failed",
+      "fit_seconds": 132.756,
+      "error": "ValueError: The 'liblinear' solver does not support multiclass classification (n_classes >= 3). Either use another solver or wrap the estimator in a OneVsRestClassifier to keep applying a one-versus-rest scheme."
+    },
+    {
+      "config": {
+        "name": "char_3_5_C8_l2",
+        "analyzer": "char",
+        "ngram_range": [
+          3,
+          5
+        ],
+        "min_df": 2,
+        "max_df": 1.0,
+        "sublinear_tf": true,
+        "C": 8.0,
+        "penalty": "l2",
+        "solver": "liblinear",
+        "class_weight": null
+      },
+      "status": "failed",
+      "fit_seconds": 147.674,
+      "error": "ValueError: The 'liblinear' solver does not support multiclass classification (n_classes >= 3). Either use another solver or wrap the estimator in a OneVsRestClassifier to keep applying a one-versus-rest scheme."
+    }
+  ],
+  "experiment_count": 14,
+  "failed_count": 3
+}

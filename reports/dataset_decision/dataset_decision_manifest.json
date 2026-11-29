@@ -1,0 +1,13 @@
+{
+  "decision": "no_verified_ground_truth_replacement",
+  "training_authorized": false,
+  "raw_data_modified": false,
+  "frozen_baseline_modified": false,
+  "datasets": {
+    "resume_posting_pairs": {"status": "quarantine_historical_llm_labels", "main_rows": 16440, "heldout_logical_rows": 747, "heldout_label": "fit", "heldout_sha256": "bdadd840b2ba2fef10157fed9e17c2c35eff79d9112372663b69d0d05075a64f"},
+    "role_radar": {"status": "auxiliary_retrieval_exploration_only", "jobs": 2500, "profiles": 640, "phase3_labels": 22465, "human_reviewed_claimed": 108, "ground_truth_accepted": false},
+    "merged_resume_job_fit": {"status": "auxiliary_representation_only", "train_rows": 80017, "test_rows": 13716, "source_train_test_resume_group_overlap": 476, "ground_truth_accepted": false},
+    "candidate_matching": {"status": "synthetic_retrieval_features_only", "resumes": 10000, "jobs": 2500, "match_records": 2500, "ground_truth_accepted": false}
+  },
+  "required_external_data": ["human-reviewed suitability labels or observed hiring outcomes", "group-disjoint IDs and splits", "annotation protocol, agreement, and adjudication record"]
+}

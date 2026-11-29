@@ -1,0 +1,17 @@
+{
+  "selected_model": "baseline",
+  "decision": "freeze baseline",
+  "criterion": "validation macro-F1 is the ranking metric; development is a single confirmation/generalization check; prefer the simpler incumbent when the optimized candidate does not confirm an improvement.",
+  "validation_macro_f1": {
+    "baseline": 0.6707880717976348,
+    "optimized": 0.6745932829563627,
+    "optimized_delta": 0.0038052111587278947
+  },
+  "development_macro_f1": {
+    "baseline": 0.6759734577128652,
+    "optimized": 0.6729550987407554,
+    "optimized_delta": -0.0030183589721097803
+  },
+  "rationale": "Optimized improves validation by 0.0038 but is lower on development by about 0.0030. Therefore confirmed generalization improvement is not established and the baseline is frozen.",
+  "no_further_model_changes": true
+}

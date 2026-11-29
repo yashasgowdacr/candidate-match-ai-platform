@@ -1,0 +1,124 @@
+{
+  "generated_at_utc": "2026-11-27T18:38:01.031145+00:00",
+  "dataset": "merged_resume_job_fit",
+  "purpose": "auxiliary text representation learning only",
+  "raw_files": [
+    {
+      "file": "dataset\\raw\\merged_resume_job_fit\\data\\train-00000-of-00002.parquet",
+      "rows": 40009,
+      "sha256": "3d158e00237b82f9f75f53b2d3729006e42fe6f3de60d2b9a5e325545d731f50",
+      "columns": [
+        "source_file",
+        "resume",
+        "jd",
+        "label",
+        "source",
+        "resume_domain",
+        "jd_domain"
+      ]
+    },
+    {
+      "file": "dataset\\raw\\merged_resume_job_fit\\data\\train-00001-of-00002.parquet",
+      "rows": 40008,
+      "sha256": "d831e713701450060690ff99fe6ee2b7542ac8f055cee47ebc52c3680ca80260",
+      "columns": [
+        "source_file",
+        "resume",
+        "jd",
+        "label",
+        "source",
+        "resume_domain",
+        "jd_domain"
+      ]
+    },
+    {
+      "file": "dataset\\raw\\merged_resume_job_fit\\data\\test-00000-of-00001.parquet",
+      "rows": 13716,
+      "sha256": "7fbe4afe8f9d423c14950b5cc4793e60035f63f11856a8a406740ed874f41e26",
+      "columns": [
+        "source_file",
+        "resume",
+        "jd",
+        "label",
+        "source",
+        "resume_domain",
+        "jd_domain"
+      ]
+    }
+  ],
+  "raw_unchanged": true,
+  "rows": {
+    "all": 93733,
+    "train_source": 80017,
+    "source_test_excluded": 13716
+  },
+  "columns": [
+    "source_file",
+    "resume",
+    "jd",
+    "label",
+    "source",
+    "resume_domain",
+    "jd_domain",
+    "resume_norm",
+    "jd_norm",
+    "resume_group",
+    "pair_hash",
+    "row_source_split"
+  ],
+  "required_columns": [
+    "resume",
+    "jd",
+    "label",
+    "source",
+    "resume_domain",
+    "jd_domain"
+  ],
+  "label_provenance": "source-provided labels; not mapped to primary high/medium/low targets and not used as supervised target labels for primary evaluation",
+  "label_counts": {
+    "No Fit": 68774,
+    "Potential Fit": 17489,
+    "Good Fit": 7470
+  },
+  "missingness": {
+    "resume": 0,
+    "jd": 0,
+    "label": 0,
+    "source": 0,
+    "resume_domain": 0,
+    "jd_domain": 0
+  },
+  "duplicates": {
+    "exact_pair_duplicate_rows_train_source": 0,
+    "unique_resume_groups_train_source": 642,
+    "max_rows_per_resume_group": 168,
+    "cross_train_source_test_resume_group_overlap": 476
+  },
+  "split_policy": "deterministic 80/10/10 hash bucket on normalized resume text; all identical normalized resumes remain in one split",
+  "split_counts": {
+    "train": 65923,
+    "validation": 7669,
+    "development": 6425
+  },
+  "split_resume_groups": {
+    "train": 529,
+    "validation": 62,
+    "development": 51
+  },
+  "split_group_overlap": {
+    "train_vs_validation": 0,
+    "development_vs_train": 0,
+    "development_vs_validation": 0
+  },
+  "excluded": [
+    "source_test is retained separately and excluded from auxiliary representation-learning splits",
+    "empty resume text is retained but its group is explicitly auditable",
+    "no candidate_matching or role_radar records used as labels"
+  ],
+  "outputs": [
+    "dataset\\processed\\auxiliary_merged_resume_job_fit\\development.jsonl",
+    "dataset\\processed\\auxiliary_merged_resume_job_fit\\source_test_excluded.jsonl",
+    "dataset\\processed\\auxiliary_merged_resume_job_fit\\train.jsonl",
+    "dataset\\processed\\auxiliary_merged_resume_job_fit\\validation.jsonl"
+  ]
+}

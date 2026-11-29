@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "selection": "validation macro-F1",
+  "best_config": {
+    "name": "word_1_2_min3_C2_l2",
+    "analyzer": "word",
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 3,
+    "max_df": 1.0,
+    "sublinear_tf": true,
+    "C": 2.0,
+    "penalty": "l2",
+    "solver": "lbfgs",
+    "class_weight": null
+  },
+  "baseline_validation_f1": 0.6708,
+  "best_validation_f1": 0.6745932829563626,
+  "development_confirmation_f1": 0.6729550987407554
+}

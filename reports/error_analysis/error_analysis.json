@@ -1,0 +1,417 @@
+{
+  "summary": {
+    "policy": {
+      "primary_data": "dataset\\processed\\primary_resume_posting_pairs.jsonl",
+      "heldout": "not referenced, read, inspected, or evaluated",
+      "development_use": "reported only; no model changes after development",
+      "raw_data_unchanged": true
+    },
+    "models": {
+      "baseline": {
+        "validation": {
+          "rows": 1644,
+          "accuracy": 0.6733576642335767,
+          "precision_macro": 0.6701803031052327,
+          "recall_macro": 0.6718559180350248,
+          "f1_macro": 0.6707880717976348,
+          "classification_report": {
+            "high": {
+              "precision": 0.7021660649819494,
+              "recall": 0.7177121771217713,
+              "f1-score": 0.7098540145985401,
+              "support": 542.0
+            },
+            "medium": {
+              "precision": 0.5909090909090909,
+              "recall": 0.5588785046728972,
+              "f1-score": 0.574447646493756,
+              "support": 535.0
+            },
+            "low": {
+              "precision": 0.7174657534246576,
+              "recall": 0.7389770723104057,
+              "f1-score": 0.7280625543006082,
+              "support": 567.0
+            },
+            "accuracy": 0.6733576642335767,
+            "macro avg": {
+              "precision": 0.6701803031052327,
+              "recall": 0.6718559180350248,
+              "f1-score": 0.6707880717976348,
+              "support": 1644.0
+            },
+            "weighted avg": {
+              "precision": 0.6712368935817281,
+              "recall": 0.6733576642335767,
+              "f1-score": 0.6720692427463583,
+              "support": 1644.0
+            }
+          },
+          "confusion_matrix_labels": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "confusion_matrix": [
+            [
+              389,
+              107,
+              46
+            ],
+            [
+              117,
+              299,
+              119
+            ],
+            [
+              48,
+              100,
+              419
+            ]
+          ]
+        },
+        "development": {
+          "rows": 1644,
+          "accuracy": 0.6757907542579076,
+          "precision_macro": 0.6745854784981873,
+          "recall_macro": 0.6793974489164055,
+          "f1_macro": 0.6759734577128652,
+          "classification_report": {
+            "high": {
+              "precision": 0.6982142857142857,
+              "recall": 0.7007168458781362,
+              "f1-score": 0.6994633273703041,
+              "support": 558.0
+            },
+            "medium": {
+              "precision": 0.6257197696737045,
+              "recall": 0.5679442508710801,
+              "f1-score": 0.5954337899543379,
+              "support": 574.0
+            },
+            "low": {
+              "precision": 0.6998223801065719,
+              "recall": 0.76953125,
+              "f1-score": 0.7330232558139534,
+              "support": 512.0
+            },
+            "accuracy": 0.6757907542579076,
+            "macro avg": {
+              "precision": 0.6745854784981873,
+              "recall": 0.6793974489164055,
+              "f1-score": 0.6759734577128652,
+              "support": 1644.0
+            },
+            "weighted avg": {
+              "precision": 0.67340375780769,
+              "recall": 0.6757907542579076,
+              "f1-score": 0.6735933327756471,
+              "support": 1644.0
+            }
+          },
+          "confusion_matrix_labels": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "confusion_matrix": [
+            [
+              391,
+              113,
+              54
+            ],
+            [
+              133,
+              326,
+              115
+            ],
+            [
+              36,
+              82,
+              394
+            ]
+          ]
+        }
+      },
+      "optimized": {
+        "validation": {
+          "rows": 1644,
+          "accuracy": 0.677007299270073,
+          "precision_macro": 0.6740374932289727,
+          "recall_macro": 0.6755510254998708,
+          "f1_macro": 0.6745932829563627,
+          "classification_report": {
+            "high": {
+              "precision": 0.705244122965642,
+              "recall": 0.7195571955719557,
+              "f1-score": 0.7123287671232876,
+              "support": 542.0
+            },
+            "medium": {
+              "precision": 0.5964566929133859,
+              "recall": 0.5663551401869159,
+              "f1-score": 0.5810162991371045,
+              "support": 535.0
+            },
+            "low": {
+              "precision": 0.7204116638078902,
+              "recall": 0.7407407407407407,
+              "f1-score": 0.7304347826086957,
+              "support": 567.0
+            },
+            "accuracy": 0.677007299270073,
+            "macro avg": {
+              "precision": 0.6740374932289727,
+              "recall": 0.6755510254998708,
+              "f1-score": 0.6745932829563627,
+              "support": 1644.0
+            },
+            "weighted avg": {
+              "precision": 0.6750730284276845,
+              "recall": 0.677007299270073,
+              "f1-score": 0.675840896325002,
+              "support": 1644.0
+            }
+          },
+          "confusion_matrix_labels": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "confusion_matrix": [
+            [
+              390,
+              106,
+              46
+            ],
+            [
+              115,
+              303,
+              117
+            ],
+            [
+              48,
+              99,
+              420
+            ]
+          ]
+        },
+        "development": {
+          "rows": 1644,
+          "accuracy": 0.6727493917274939,
+          "precision_macro": 0.6714868002157605,
+          "recall_macro": 0.6762995352027733,
+          "f1_macro": 0.6729550987407554,
+          "classification_report": {
+            "high": {
+              "precision": 0.6950354609929078,
+              "recall": 0.7025089605734767,
+              "f1-score": 0.6987522281639929,
+              "support": 558.0
+            },
+            "medium": {
+              "precision": 0.6199616122840691,
+              "recall": 0.5627177700348432,
+              "f1-score": 0.5899543378995433,
+              "support": 574.0
+            },
+            "low": {
+              "precision": 0.6994633273703041,
+              "recall": 0.763671875,
+              "f1-score": 0.7301587301587301,
+              "support": 512.0
+            },
+            "accuracy": 0.6727493917274939,
+            "macro avg": {
+              "precision": 0.6714868002157605,
+              "recall": 0.6762995352027733,
+              "f1-score": 0.6729550987407554,
+              "support": 1644.0
+            },
+            "weighted avg": {
+              "precision": 0.6702025403276727,
+              "recall": 0.6727493917274939,
+              "f1-score": 0.6705467172208733,
+              "support": 1644.0
+            }
+          },
+          "confusion_matrix_labels": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "confusion_matrix": [
+            [
+              392,
+              113,
+              53
+            ],
+            [
+              136,
+              323,
+              115
+            ],
+            [
+              36,
+              85,
+              391
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "error_count_any_model": 540,
+  "misclassified_examples": [
+    {
+      "row_number": 2,
+      "pair_id": "3900954831_02014",
+      "true_label": "high",
+      "baseline_prediction": "low",
+      "optimized_prediction": "low",
+      "job_domain": "Database Admin",
+      "resume_domain": "Database Admin",
+      "skill_coverage": 0.5,
+      "years_gap": "5.0",
+      "cause_category": "ambiguous text-only boundary; no supported single cause",
+      "cause_support": "cautious interpretation",
+      "job_excerpt_redacted": "database developer 5+ years of database development/administration experience. experience with oracle development and administration. experience with sql and/or pl/sql. experience with informatica, hadoop, and/or korn a plus. financial services industry experience a plus. title: database developerjob type: direct full-time hirelocation: bala cynwyd, pa (onsite 3 days/week) we are recruiting on behalf of our client, a major financial services company, for a full-time position. my company, mitchel\u2026",
+      "resume_excerpt_redacted": "database analyst iii amboy, mn work experience database analyst iii consolidated communications february 2008 to present duties: responsible for daily administration of oracle databases including backups, automated backup verification, upgrades, new implementations, migrations, disaster recovery plans, database replications, best practices, ensuring sox compliance, security, and performance monitoring. administration of windows servers, aix, sco, and linux platforms related to oracle database se\u2026"
+    },
+    {
+      "row_number": 6,
+      "pair_id": "3905291034_00324",
+      "true_label": "high",
+      "baseline_prediction": "low",
+      "optimized_prediction": "low",
+      "job_domain": "Database Admin",
+      "resume_domain": "Database Admin",
+      "skill_coverage": 0.16666666666666666,
+      "years_gap": "5.0",
+      "cause_category": "low recorded skill coverage",
+      "cause_support": "record-supported",
+      "job_excerpt_redacted": "obiee developer bachelor's degree in computer science or relevant professional experience preferred. at least 5 years of experience using obiee/oas, powerbi or tableau; demonstrated experience developing and supporting it applications. experience with obiee/oas, powerbi or tableau in developing reports and dashboards and configuring the metadata. ability to work independently and manage multiple task assignments. strong problem solving and troubleshooting skills. strong oral and written communic\u2026",
+      "resume_excerpt_redacted": "database developer silver spring, md i have 10 years experience in the it industry. i have strong background in several business intelligence application. i am oracle business intelligence developer and database developer with expertise in presentation services and building repository. strong engineering professional with a bachelor's degree focused in information technology from university of maryland university college. specialties/expertise * oracle obiee developer * application design, imple\u2026"
+    },
+    {
+      "row_number": 17,
+      "pair_id": "3901961674_00451",
+      "true_label": "high",
+      "baseline_prediction": "low",
+      "optimized_prediction": "low",
+      "job_domain": "Database Admin",
+      "resume_domain": "Database Admin",
+      "skill_coverage": 0.25,
+      "years_gap": "",
+      "cause_category": "low recorded skill coverage",
+      "cause_support": "record-supported",
+      "job_excerpt_redacted": "system analyst bachelor's degree in computer science, management information systems, computer engineering, electrical engineering, or a related field. proficiency in sql and database management. experience providing application or database technical support. familiarity with automated processes and scripting languages is a plus. excellent communication and interpersonal skills. ability to work effectively in a team environment and collaborate across departments. system analyst plymouth meeting,\u2026",
+      "resume_excerpt_redacted": "pricing operation's database administrator - eaton- cooper lighting atlanta, ga work experience pricing operation's database administrator eaton- cooper lighting - peachtree city, ga november 2018 to present provide technical support for pricing operations. essential duties and responsibilities include but are not limited to: maintain integrity of applications software and databases through investigation and regular monitoring analyze loading, databases, and analytical support analyze user repor\u2026"
+    },
+    {
+      "row_number": 24,
+      "pair_id": "3903842720_01854",
+      "true_label": "high",
+      "baseline_prediction": "low",
+      "optimized_prediction": "low",
+      "job_domain": "Database Admin",
+      "resume_domain": "Database Admin",
+      "skill_coverage": 0.16666666666666666,
+      "years_gap": "8.0",
+      "cause_category": "low recorded skill coverage",
+      "cause_support": "record-supported",
+      "job_excerpt_redacted": "business systems analyst (data integrations) bachelors degree in computer science, information technology, or stem/technology-related degree. 2+ years of experience importing/exporting data (etl/elt) for use in application systems integration, report software, business process support, data analysis, and business use. 2+ years of experience delivering and supporting bi/ba/bsa activities and data-driven solutions. 2+ years of experience developing integrations between custom-developed and off-the\u2026",
+      "resume_excerpt_redacted": "database programmer - cornerstone building brands columbus, oh motivated it professional with a passion for continuous learning and improvement. nearly 10 years of it experience in areas such as database and sql server administration, bi and etl development, report development, systems administration, networking, and software and hardware it support. strong background in problem solving and process improvements with a talent for finding innovative solutions for complex problems. authorized to wo\u2026"
+    },
+    {
+      "row_number": 30,
+      "pair_id": "3901393509_01921",
+      "true_label": "high",
+      "baseline_prediction": "low",
+      "optimized_prediction": "low",
+      "job_domain": "Database Admin",
+      "resume_domain": "Database Admin",
+      "skill_coverage": 0.3684210526315789,
+      "years_gap": "5.0",
+      "cause_category": "ambiguous text-only boundary; no supported single cause",
+      "cause_support": "cautious interpretation",
+      "job_excerpt_redacted": "business intelligence developer degree in management information systems/computer science or equivalent (mba is desirable or equivalent experience). minimum 5 years of experience implementing enterprise business systems/data applications in large global organizations. prior implementation and optimization of data analytics tools such as powerbi, tableau, microstrategy and/or business objects. proven track record of successfully aligning technology around strategic business goals in large global \u2026",
+      "resume_excerpt_redacted": "senior manager, client analytics & reporting senior technical lead prosper, tx twenty years of experience in information technology with the majority in healthcare and insurance extensive technical expertise and business knowledge gained from nine years of experience as a technical consultant to clients in healthcare, insurance, finance and mortgage industries successful creation and implementation of impactful and innovative business solutions in the areas of workflow optimization, inventory ma\u2026"
+    },
+    {
+      "row_number": 242,
+      "pair_id": "3891256033_12670",
+      "true_label": "high",
+      "baseline_prediction": "low",
+      "optimized_prediction": "low",
+      "job_domain": "Backend developer",
+      "resume_domain": "Backend developer",
+      "skill_coverage": 0.46153846153846156,
+      "years_gap": "",
+      "cause_category": "ambiguous text-only boundary; no supported single cause",
+      "cause_support": "cautious interpretation",
+      "job_excerpt_redacted": "lead sailpoint iiq developer experience in designing and developing sailpoint identityiq solutions. proficiency in java/j2ee, xml, and sql. knowledge of identity and access management (iam) concepts and best practices. experience with deployment and configuration of sailpoint identityiq. strong analytical and problem-solving skills. experience with agile methodologies. excellent communication and interpersonal skills. ability to work independently and remotely. cissp or other relevant certificat\u2026",
+      "resume_excerpt_redacted": "sailpoint developer sailpoint developer norfolk, va software developer with 5+ years of professional experience in identity and access management and web application development using java, bean shell, and sailpoint iiq. installed and con?gured sailpoint iiq 6.3, 7.0, 7.2 and 7.3 in both linux environment & windows environment. experienced with di?erent connectors such as active directory, azure active directory, ldap, jdbc, adam, web services, scim, salesforce, workday, servicenow, linux, okta,\u2026"
+    },
+    {
+      "row_number": 244,
+      "pair_id": "2d8ef8f72eef420b17f3d33223801ea2_14461",
+      "true_label": "high",
+      "baseline_prediction": "low",
+      "optimized_prediction": "low",
+      "job_domain": "Backend developer",
+      "resume_domain": "Backend developer",
+      "skill_coverage": 0.7142857142857143,
+      "years_gap": "3.0",
+      "cause_category": "ambiguous text-only boundary; no supported single cause",
+      "cause_support": "cautious interpretation",
+      "job_excerpt_redacted": "java developer bachelor's degree, in computer science/it is preferred. 1-2 years previous experience working on a mobile platform required. must have demonstrated ability to organize and manage multiple projects successfully. proficient in java with good knowledge of its ecosystems. familiar with various designs and architectural patterns. detail oriented while demonstrating accuracy. effective communication skills. ability to work independently. web programming skills. software development proc\u2026",
+      "resume_excerpt_redacted": "android developer pittsburgh, pa 4+ years of it experience, entailing 3+ years in android based mobile applications analysis, design & development for multiple screen sizes for both android phones & tablets practical implementation of android life cycle, fragments, intents, threads on android, binding services, implicit and explicit intents. deep understanding of android frameworks. experienced with front-end technologies html/css, html 5 and javascript. expertise in developing applications usin\u2026"
+    },
+    {
+      "row_number": 286,
+      "pair_id": "3902952176_19327",
+      "true_label": "high",
+      "baseline_prediction": "low",
+      "optimized_prediction": "low",
+      "job_domain": "Backend developer",
+      "resume_domain": "Backend developer",
+      "skill_coverage": 0.5555555555555556,
+      "years_gap": "",
+      "cause_category": "ambiguous text-only boundary; no supported single cause",
+      "cause_support": "cautious interpretation",
+      "job_excerpt_redacted": "summer intern 2024 - software engineering internship - firmware currently pursuing a degree in computer science, electrical engineering, or a related field. strong programming skills in c++ and/or python. understanding of embedded systems and firmware development. good problem\u2010solving and analytical skills. excellent verbal and written communication skills. good understanding of physics and servo feedback control system is plus. fast learning to enhance new skills. ability to work collaborativel\u2026",
+      "resume_excerpt_redacted": "independent python and c++ developer north canton, oh electrical & computer engineer with demonstrated success in research and development involving vehicle, motors, motion controls, mechanical dynamic systems and electronic controls. self-motivated and innovative thinker who consistently pursues new challenges to stretch abilities, expand knowledge and bring greater returns to employer. experiences include: c++ and python programming mechatronic control system embedded real-time system control \u2026"
+    },
+    {
+      "row_number": 320,
+      "pair_id": "3905874923_22376",
+      "true_label": "high",
+      "baseline_prediction": "low",
+      "optimized_prediction": "low",
+      "job_domain": "Backend developer",
+      "resume_domain": "Backend developer",
+      "skill_coverage": 0.5555555555555556,
+      "years_gap": "3.0",
+      "cause_category": "ambiguous text-only boundary; no supported single cause",
+      "cause_support": "cautious interpretation",
+      "job_excerpt_redacted": "sap crystal report developer 8-10 years of experience. hands on development experience in sap crystal reports, sap business objects, oracle plsql. good communication skills and be a good team player. experience working on complex data architecture. on-call support. experience working in agile/scrum methodology. strong communication and documentation skills. dice is the leading career destination for tech experts at every stage of their careers. our client, stanley david and associates, is seekin\u2026",
+      "resume_excerpt_redacted": "associate - cognizant technology solutions u.s. corporation newark, de a dynamic professional with 11 years of experience in data warehousing and business intelligence technologies along with around 4 years of data visualization using tableau. expertise in business objects 4.1, 4.0, xi r3/r2, tableau 2018.2 and business objects administration etc. worked in all phases of bw/bi full life cycles including analysis, design, development, testing, deployment, post-production support/maintenance, docu\u2026"
+    },
+    {
+      "row_number": 371,
+      "pair_id": "3899523291_13646",
+      "true_label": "high",
+      "baseline_prediction": "low",
+      "optimized_prediction": "low",
+      "job_domain": "Backend developer",
+      "resume_domain": "Backend developer",
+      "skill_coverage": 0.25925925925925924,
+      "years_gap": "",
+      "cause_category": "low recorded skill coverage",
+      "cause_support": "record-supported",
+      "job_excerpt_redacted": "senior performance engineer deep understanding of web engineering, jee architecture stacks and performance patterns, performance tools, types of performance testing, tools, performance analysis. experience in architecting end-to-end application performance management solutions in the area of emerging technologies (web, mobile). strong experience with testing tools such as load runner and jmeter, performance monitoring tools such as dynatrace and splunk, and analytics tools such as google analyti\u2026",
+      "resume_excerpt_redacted": "performance engineer - hcl america bellevue, wa 12+ years of work experience in development, software quality assurance, performance engineering, performance testing & devops experience in configuring and maintaining amazon web services(aws) which include services like amazon ec2, elastic load balancing & auto scaling experience in creating customized dashboards and monitor production application behavior hands on experience in tools like hploadrunner, jmeter, appdynamics, dynatrace, splunk, jpr\u2026"
+    }
+  ]
+}

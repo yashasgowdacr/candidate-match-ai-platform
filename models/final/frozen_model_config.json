@@ -1,0 +1,7 @@
+{
+  "model": "baseline",
+  "artifact": "models/final/primary_tfidf_logreg_frozen_baseline.joblib",
+  "config_source": "reports/baseline/BASELINE_REPORT.md",
+  "selection_source": "reports/error_analysis/selection.json",
+  "selection_locked": true
+}

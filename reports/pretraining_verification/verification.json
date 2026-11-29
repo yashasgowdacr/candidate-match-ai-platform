@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "issues": [],
+  "primary": {
+    "rows": 16440,
+    "columns": [
+      "band",
+      "cosine",
+      "degree_met",
+      "degree_required",
+      "degree_resume",
+      "fit",
+      "jev_margin",
+      "jev_p_fit",
+      "jev_p_high",
+      "jev_p_low",
+      "jev_p_medium",
+      "jev_share",
+      "job_description",
+      "job_domain",
+      "job_group_id",
+      "job_id",
+      "job_qualifications",
+      "job_text_norm",
+      "job_title",
+      "label",
+      "model",
+      "pair_id",
+      "pair_type",
+      "pool",
+      "questions_version",
+      "rank",
+      "resume_domain",
+      "resume_education",
+      "resume_group_id",
+      "resume_id",
+      "resume_qualifications",
+      "resume_text_clean",
+      "resume_text_norm",
+      "skill_coverage",
+      "skills_required",
+      "source_file",
+      "source_row",
+      "split",
+      "years_gap",
+      "years_required",
+      "years_resume"
+    ],
+    "labels": {
+      "high": 5480,
+      "medium": 5480,
+      "low": 5480
+    },
+    "splits": {
+      "train": 13152,
+      "validation": 1644,
+      "development": 1644
+    },
+    "resume_groups": {
+      "train": 13152,
+      "validation": 1644,
+      "development": 1644
+    },
+    "duplicate_records": 0
+  },
+  "heldout": {
+    "rows": 747,
+    "raw_sha256": "bdadd840b2ba2fef10157fed9e17c2c35eff79d9112372663b69d0d05075a64f",
+    "processed_sha256": "bdadd840b2ba2fef10157fed9e17c2c35eff79d9112372663b69d0d05075a64f",
+    "byte_identical": true
+  },
+  "auxiliary": {
+    "rows": {
+      "train": 65923,
+      "validation": 7669,
+      "development": 6425
+    },
+    "resume_groups": {
+      "train": 529,
+      "validation": 62,
+      "development": 51
+    },
+    "pair_hashes": 80017,
+    "primary_label_space_used": false
+  }
+}

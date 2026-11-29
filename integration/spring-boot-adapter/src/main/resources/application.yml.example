@@ -1,0 +1,4 @@
+ml:
+  inference:
+    # Override with an environment-specific value; keep secrets out of source control.
+    base-url: ${ML_INFERENCE_BASE_URL:http://127.0.0.1:8091}

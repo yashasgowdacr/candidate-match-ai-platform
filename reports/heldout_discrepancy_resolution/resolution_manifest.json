@@ -1,0 +1,156 @@
+{
+  "generated_at_utc": "2026-11-29T13:35:00+00:00",
+  "status": "RESOLVED_ARTIFACT_IDENTITY_LABELS_NOT_GROUND_TRUTH",
+  "evaluation_performed": false,
+  "rows_loaded_for_evaluation": 0,
+  "expected_authoritative_rows": 747,
+  "expected_label_column": "label",
+  "observed_source_label_column": "fit",
+  "documented_upstream": {
+    "dataset": "anatiagent/resume-posting-pairs",
+    "config": "heldout_scraped_2026-10",
+    "split": "test",
+    "url": "https://huggingface.co/datasets/anatiagent/resume-posting-pairs/resolve/main/heldout_scraped/2026-10/pair_dataset_resume_first_jev-1.13_q1_cap10_minp0.6_rw50_pw30_unbalanced.csv",
+    "retrieval_status": 200,
+    "bytes": 4331231,
+    "sha256": "bdadd840b2ba2fef10157fed9e17c2c35eff79d9112372663b69d0d05075a64f",
+    "physical_lines": 4066,
+    "logical_data_rows_quote_aware": 747,
+    "header_matches_local": true,
+    "byte_identical_to_local_raw": true
+  },
+  "upstream_history": {
+    "refs_checked": {
+      "main": "c466a1616fe3b8e5eedda2b75778bed303a52db6"
+    },
+    "commits_checked": [
+      {
+        "commit": "e3108d233e41347a9bd45aba1757a920729488d6",
+        "date": "2026-10-16T16:12:46.000Z",
+        "title": "Add the HELDOUT_scraped 2026-10 pair set (747 pairs)",
+        "file_path": "heldout_scraped/2026-10/pair_dataset_resume_first_jev-1.13_q1_cap10_minp0.6_rw50_pw30_unbalanced.csv",
+        "file_object": "a543bb1ed8870699da17b587ade1ebe66d3ef0a6",
+        "bytes": 4331231,
+        "physical_lines": 4066,
+        "logical_data_rows_quote_aware": 747,
+        "schema_label_column": "fit"
+      },
+      {
+        "commit": "ad69c479e726da0a8fb8a41f11ea066a842bfeae",
+        "date": "2026-10-16T16:16:36.000Z",
+        "title": "Add dataset card: main and heldout_scraped_2026-10 configs",
+        "same_file_object": true
+      },
+      {
+        "commit": "c466a1616fe3b8e5eedda2b75778bed303a52db6",
+        "date": "2026-11-07T08:12:28.000Z",
+        "title": "resume_text_clean: drop the repeated title and the ? left where a bullet was",
+        "same_file_object": true
+      }
+    ],
+    "local_git_checkout": false,
+    "alternate_747_row_copy_found": false
+  },
+  "readme": "dataset\\raw\\resume_posting_pairs\\README.md",
+  "raw_source": {
+    "path": "dataset\\raw\\resume_posting_pairs\\heldout_scraped\\2026-10\\pair_dataset_resume_first_jev-1.13_q1_cap10_minp0.6_rw50_pw30_unbalanced.csv",
+    "bytes": 4331231,
+    "sha256": "bdadd840b2ba2fef10157fed9e17c2c35eff79d9112372663b69d0d05075a64f",
+    "physical_lines": 4066,
+    "logical_data_rows_quote_aware": 747,
+    "header_columns": [
+      "pair_id",
+      "job_id",
+      "resume_id",
+      "job_domain",
+      "resume_domain",
+      "pair_type",
+      "pool",
+      "fit",
+      "jev_p_high",
+      "jev_p_medium",
+      "jev_p_low",
+      "jev_p_fit",
+      "jev_margin",
+      "jev_share",
+      "model",
+      "questions_version",
+      "band",
+      "rank",
+      "cosine",
+      "skill_coverage",
+      "skills_required",
+      "years_required",
+      "years_resume",
+      "years_gap",
+      "degree_required",
+      "degree_resume",
+      "degree_met",
+      "job_title",
+      "job_qualifications",
+      "resume_education",
+      "resume_qualifications",
+      "job_description",
+      "resume_text_clean"
+    ],
+    "header_matches_expected": true
+  },
+  "processed_artifact": {
+    "path": "dataset\\processed\\evaluation_holdout\\resume_posting_pairs_heldout.csv",
+    "bytes": 4331231,
+    "sha256": "bdadd840b2ba2fef10157fed9e17c2c35eff79d9112372663b69d0d05075a64f",
+    "physical_lines": 4066,
+    "logical_data_rows_quote_aware": 747,
+    "header_columns": [
+      "pair_id",
+      "job_id",
+      "resume_id",
+      "job_domain",
+      "resume_domain",
+      "pair_type",
+      "pool",
+      "fit",
+      "jev_p_high",
+      "jev_p_medium",
+      "jev_p_low",
+      "jev_p_fit",
+      "jev_margin",
+      "jev_share",
+      "model",
+      "questions_version",
+      "band",
+      "rank",
+      "cosine",
+      "skill_coverage",
+      "skills_required",
+      "years_required",
+      "years_resume",
+      "years_gap",
+      "degree_required",
+      "degree_resume",
+      "degree_met",
+      "job_title",
+      "job_qualifications",
+      "resume_education",
+      "resume_qualifications",
+      "job_description",
+      "resume_text_clean"
+    ],
+    "header_matches_expected": true
+  },
+  "byte_identical_raw_processed": true,
+  "blocking_findings": [],
+  "resolved_findings": [
+    "The 4,065 physical-line observation was caused by embedded newlines; quote-aware CSV parsing confirms 747 logical data rows.",
+    "The raw and processed artifacts are byte-identical and the upstream history identifies the same artifact.",
+    "The remaining limitation is label provenance: fit is an LLM judge label, not independently verified suitability ground truth."
+  ],
+  "required_missing_evidence": [
+    "Human-reviewed suitability labels or observed hiring outcomes on a group-disjoint final test set."
+  ],
+  "preservation": {
+    "raw_modified": false,
+    "existing_processed_modified": false,
+    "corrected_artifact_created": false
+  }
+}

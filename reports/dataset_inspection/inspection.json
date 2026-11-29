@@ -1,0 +1,564 @@
+{
+  "raw_root": "C:\\Users\\msika\\OneDrive\\Desktop\\CV-SELECTOR\\candidate-job-ml\\dataset\\raw",
+  "files": [
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\benchmarks.json",
+      "format": "json",
+      "json_type": "object",
+      "json_rows": null,
+      "json_keys": [
+        "benchmark_profile",
+        "jobs",
+        "baselines"
+      ]
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\gold_labels.json",
+      "format": "json",
+      "json_type": "array",
+      "json_rows": 108,
+      "json_keys": null
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\models\\onnx\\config.json",
+      "format": "json",
+      "json_type": "object",
+      "json_rows": null,
+      "json_keys": [
+        "feature_names",
+        "composite_weights",
+        "shortlist_threshold",
+        "overqualified_threshold",
+        "score_range",
+        "models"
+      ]
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\models\\onnx\\embedding_tokenizer\\tokenizer.json",
+      "format": "json",
+      "json_type": "object",
+      "json_rows": null,
+      "json_keys": [
+        "version",
+        "truncation",
+        "padding",
+        "added_tokens",
+        "normalizer",
+        "pre_tokenizer",
+        "post_processor",
+        "decoder",
+        "model"
+      ]
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\models\\onnx\\embedding_tokenizer\\tokenizer_config.json",
+      "format": "json",
+      "json_type": "object",
+      "json_rows": null,
+      "json_keys": [
+        "backend",
+        "cls_token",
+        "do_basic_tokenize",
+        "do_lower_case",
+        "is_local",
+        "local_files_only",
+        "mask_token",
+        "max_length",
+        "model_max_length",
+        "never_split",
+        "pad_to_multiple_of",
+        "pad_token",
+        "pad_token_type_id",
+        "padding_side",
+        "sep_token",
+        "stride",
+        "strip_accents",
+        "tokenize_chinese_chars",
+        "tokenizer_class",
+        "truncation_side",
+        "truncation_strategy",
+        "unk_token"
+      ]
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\models\\onnx\\reranker_tokenizer\\tokenizer.json",
+      "format": "json",
+      "json_type": "object",
+      "json_rows": null,
+      "json_keys": [
+        "version",
+        "truncation",
+        "padding",
+        "added_tokens",
+        "normalizer",
+        "pre_tokenizer",
+        "post_processor",
+        "decoder",
+        "model"
+      ]
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\models\\onnx\\reranker_tokenizer\\tokenizer_config.json",
+      "format": "json",
+      "json_type": "object",
+      "json_rows": null,
+      "json_keys": [
+        "backend",
+        "clean_up_tokenization_spaces",
+        "cls_token",
+        "do_basic_tokenize",
+        "do_lower_case",
+        "is_local",
+        "local_files_only",
+        "mask_token",
+        "max_length",
+        "model_max_length",
+        "never_split",
+        "pad_to_multiple_of",
+        "pad_token",
+        "pad_token_type_id",
+        "padding_side",
+        "sep_token",
+        "stride",
+        "strip_accents",
+        "tokenize_chinese_chars",
+        "tokenizer_class",
+        "truncation_side",
+        "truncation_strategy",
+        "unk_token"
+      ]
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\models\\onnx\\skills_calibration.json",
+      "format": "json",
+      "json_type": "object",
+      "json_rows": null,
+      "json_keys": [
+        "X_thresholds",
+        "y_thresholds",
+        "X_min",
+        "X_max",
+        "y_min",
+        "y_max"
+      ]
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\phase2_labels.json",
+      "format": "json",
+      "json_type": "array",
+      "json_rows": 4945,
+      "json_keys": null
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\phase2_pairs.json",
+      "format": "json",
+      "json_type": "array",
+      "json_rows": 5000,
+      "json_keys": null
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\phase3_labels.json",
+      "format": "json",
+      "json_type": "array",
+      "json_rows": 22465,
+      "json_keys": null
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\phase3_pairs.json",
+      "format": "json",
+      "json_type": "array",
+      "json_rows": 5000,
+      "json_keys": null
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\scraped_jobs.json",
+      "format": "json",
+      "json_type": "array",
+      "json_rows": 2500,
+      "json_keys": null
+    },
+    {
+      "dataset": "role_radar",
+      "file": "dataset\\raw\\role_radar\\synthetic_profiles.json",
+      "format": "json",
+      "json_type": "array",
+      "json_rows": 640,
+      "json_keys": null
+    },
+    {
+      "dataset": "merged_resume_job_fit",
+      "file": "dataset\\raw\\merged_resume_job_fit\\data\\test-00000-of-00001.parquet",
+      "format": "parquet",
+      "note": "binary tabular file; inspect with parquetjs-lite/Python runner",
+      "bytes": 43918179
+    },
+    {
+      "dataset": "merged_resume_job_fit",
+      "file": "dataset\\raw\\merged_resume_job_fit\\data\\train-00000-of-00002.parquet",
+      "format": "parquet",
+      "note": "binary tabular file; inspect with parquetjs-lite/Python runner",
+      "bytes": 128658586
+    },
+    {
+      "dataset": "merged_resume_job_fit",
+      "file": "dataset\\raw\\merged_resume_job_fit\\data\\train-00001-of-00002.parquet",
+      "format": "parquet",
+      "note": "binary tabular file; inspect with parquetjs-lite/Python runner",
+      "bytes": 128300446
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\Comparison- Seniority Supply vs Demand.png",
+      "format": ".png",
+      "bytes": 55105
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\Correlation Matrix- Resume Features .png",
+      "format": ".png",
+      "bytes": 44836
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\data\\resumes-00000-of-00001.parquet",
+      "format": "parquet",
+      "note": "binary tabular file; inspect with parquetjs-lite/Python runner",
+      "bytes": 277342
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\EDA_noteook.ipynb",
+      "format": ".ipynb",
+      "bytes": 2495026
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\embeddings\\best_job_emb.npy",
+      "format": ".npy",
+      "bytes": 7680128
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\embeddings\\best_resume_emb.npy",
+      "format": ".npy",
+      "bytes": 30720128
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\embeddings\\jobs_embeddings.parquet",
+      "format": "parquet",
+      "note": "binary tabular file; inspect with parquetjs-lite/Python runner",
+      "bytes": 11981374
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\embeddings\\resumes_embeddings.parquet",
+      "format": "parquet",
+      "note": "binary tabular file; inspect with parquetjs-lite/Python runner",
+      "bytes": 47624502
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\jobs\\train-00000-of-00001.parquet",
+      "format": "parquet",
+      "note": "binary tabular file; inspect with parquetjs-lite/Python runner",
+      "bytes": 56026
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\matches\\train-00000-of-00001.parquet",
+      "format": "parquet",
+      "note": "binary tabular file; inspect with parquetjs-lite/Python runner",
+      "bytes": 274261
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\resumes\\train-00000-of-00001.parquet",
+      "format": "parquet",
+      "note": "binary tabular file; inspect with parquetjs-lite/Python runner",
+      "bytes": 277342
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\Skills Overlap- Resumes vs Jobs.png",
+      "format": ".png",
+      "bytes": 32755
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\Synthetic_Data_Generation (1).ipynb",
+      "format": ".ipynb",
+      "bytes": 2495026
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\Top 20 Most Common Skills.png",
+      "format": ".png",
+      "bytes": 77881
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\Years of Experience by Seniority.png",
+      "format": ".png",
+      "bytes": 30028
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\embeddings\\job_ids.csv",
+      "format": "csv",
+      "rows": 2500,
+      "columns": [
+        "job_id"
+      ],
+      "duplicate_rows": 0,
+      "missing": {},
+      "label_like": {}
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\embeddings\\embedding_model_comparison.csv",
+      "format": "csv",
+      "rows": 3,
+      "columns": [
+        "model",
+        "recall@5",
+        "recall@10",
+        "recall@20"
+      ],
+      "duplicate_rows": 0,
+      "missing": {},
+      "label_like": {}
+    },
+    {
+      "dataset": "candidate_matching",
+      "file": "dataset\\raw\\candidate_matching\\embeddings\\resume_ids.csv",
+      "format": "csv",
+      "rows": 10000,
+      "columns": [
+        "resume_id"
+      ],
+      "duplicate_rows": 0,
+      "missing": {},
+      "label_like": {}
+    },
+    {
+      "dataset": "resume_posting_pairs",
+      "file": "dataset\\raw\\resume_posting_pairs\\heldout_scraped\\2026-10\\pair_dataset_resume_first_jev-1.13_q1_cap10_minp0.6_rw50_pw30_unbalanced.csv",
+      "format": "csv",
+      "rows": 747,
+      "columns": [
+        "pair_id",
+        "job_id",
+        "resume_id",
+        "job_domain",
+        "resume_domain",
+        "pair_type",
+        "pool",
+        "fit",
+        "jev_p_high",
+        "jev_p_medium",
+        "jev_p_low",
+        "jev_p_fit",
+        "jev_margin",
+        "jev_share",
+        "model",
+        "questions_version",
+        "band",
+        "rank",
+        "cosine",
+        "skill_coverage",
+        "skills_required",
+        "years_required",
+        "years_resume",
+        "years_gap",
+        "degree_required",
+        "degree_resume",
+        "degree_met",
+        "job_title",
+        "job_qualifications",
+        "resume_education",
+        "resume_qualifications",
+        "job_description",
+        "resume_text_clean"
+      ],
+      "duplicate_rows": 0,
+      "missing": {
+        "degree_required": 522,
+        "degree_met": 522,
+        "resume_education": 244,
+        "years_required": 240,
+        "years_resume": 613,
+        "years_gap": 637
+      },
+      "label_like": {
+        "fit": {
+          "high": 154,
+          "medium": 293,
+          "low": 300
+        },
+        "jev_p_fit": {
+          "0.99": 48,
+          "0.96": 17,
+          "0.91": 14,
+          "0.89": 8,
+          "0.88": 14,
+          "0.8200000000000001": 9,
+          "0.77": 12,
+          "0.73": 14,
+          "0.68": 14,
+          "0.64": 16,
+          "0.61": 22,
+          "0.6000000000000001": 28,
+          "0.98": 26,
+          "0.9500000000000001": 12,
+          "0.9400000000000001": 11,
+          "0.9": 12,
+          "0.74": 19,
+          "0.71": 12,
+          "0.92": 14,
+          "0.85": 13,
+          "0.8300000000000001": 20,
+          "0.78": 20,
+          "0.75": 16,
+          "0.72": 8,
+          "0.67": 17,
+          "0.65": 19,
+          "0.63": 16,
+          "0.84": 19,
+          "0.6900000000000001": 15,
+          "0.62": 19,
+          "1.0": 80,
+          "0.97": 20,
+          "0.93": 16,
+          "0.87": 8,
+          "0.81": 18,
+          "0.8": 20,
+          "0.79": 18,
+          "0.76": 20,
+          "0.7000000000000001": 11,
+          "0.66": 19,
+          "0.679999999999999": 1,
+          "0.86": 11,
+          "0.929999999999999": 1
+        }
+      }
+    },
+    {
+      "dataset": "resume_posting_pairs",
+      "file": "dataset\\raw\\resume_posting_pairs\\pair_dataset_resume_posting1110.csv",
+      "format": "csv",
+      "rows": 16440,
+      "columns": [
+        "pair_id",
+        "job_id",
+        "resume_id",
+        "job_domain",
+        "resume_domain",
+        "pair_type",
+        "pool",
+        "fit",
+        "jev_p_high",
+        "jev_p_medium",
+        "jev_p_low",
+        "jev_p_fit",
+        "jev_margin",
+        "jev_share",
+        "model",
+        "questions_version",
+        "band",
+        "rank",
+        "cosine",
+        "skill_coverage",
+        "skills_required",
+        "years_required",
+        "years_resume",
+        "years_gap",
+        "degree_required",
+        "degree_resume",
+        "degree_met",
+        "job_title",
+        "job_qualifications",
+        "resume_education",
+        "resume_qualifications",
+        "job_description",
+        "resume_text_clean"
+      ],
+      "duplicate_rows": 0,
+      "missing": {
+        "years_required": 3714,
+        "years_gap": 9301,
+        "degree_required": 7275,
+        "degree_met": 7275,
+        "resume_education": 1121,
+        "years_resume": 8110,
+        "rank": 556
+      },
+      "label_like": {
+        "fit": {
+          "high": 5480,
+          "medium": 5480,
+          "low": 5480
+        },
+        "jev_p_fit": {
+          "1.0": 2074,
+          "0.99": 1100,
+          "0.98": 529,
+          "0.97": 447,
+          "0.96": 400,
+          "0.9500000000000001": 329,
+          "0.9400000000000001": 342,
+          "0.93": 320,
+          "0.929999999999999": 28,
+          "0.92": 271,
+          "0.91": 309,
+          "0.9": 265,
+          "0.89": 275,
+          "0.88": 258,
+          "0.87": 249,
+          "0.86": 277,
+          "0.85": 279,
+          "0.84": 274,
+          "0.8300000000000001": 313,
+          "0.8200000000000001": 285,
+          "0.81": 290,
+          "0.809999999999999": 35,
+          "0.8": 347,
+          "0.79": 368,
+          "0.78": 359,
+          "0.77": 418,
+          "0.76": 396,
+          "0.75": 421,
+          "0.74": 434,
+          "0.73": 439,
+          "0.72": 390,
+          "0.71": 425,
+          "0.7000000000000001": 423,
+          "0.6900000000000001": 435,
+          "0.68": 419,
+          "0.67": 367,
+          "0.66": 389,
+          "0.65": 350,
+          "0.64": 250,
+          "0.63": 201,
+          "0.62": 197,
+          "0.61": 218,
+          "0.6000000000000001": 196,
+          "0.679999999999999": 49
+        }
+      }
+    }
+  ]
+}
