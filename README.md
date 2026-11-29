@@ -44,8 +44,8 @@ Set `VITE_API_BASE_URL` to the Spring Boot base URL (default `http://127.0.0.1:8
 - `frontend/` — React/TypeScript interface.
 - `integration/python-inference/` — frozen-model inference HTTP service.
 - `integration/spring-boot-adapter/` — Spring Boot API adapter and regression tests.
-- `models/`, `dataset/`, `reports/`, `annotation/` — existing research artifacts and governance records.
+- `models/`, `dataset/`, `reports/`, `annotation/` — model configuration, dataset provenance, experiment evidence, and the retained annotation protocol.
 
 ## Limitations and provenance
 
-The frontend does not retrain, tune, evaluate, or alter the frozen model, datasets, labels, historical reports, or approval status. The existing model and labels have not established target validity, real-world accuracy, fairness, legal suitability, or hiring relevance. Dataset provenance and the proposal-pending-domain-owner-approval status remain documented in `annotation/` and `reports/`. Do not enter real candidate data. A production deployment would require authentication, authorization, rate limiting, audit controls, privacy review, legal/fairness review, domain-owner approval, and empirical validation.
+The frontend does not retrain, tune, evaluate, or alter the frozen model, datasets, labels, or historical reports. The existing model and labels have not established target validity, real-world accuracy, fairness, legal suitability, or hiring relevance. Dataset provenance and the unresolved annotation status remain documented in `annotation/` and `reports/`. Do not enter real candidate data. A production deployment would require authentication, authorization, rate limiting, audit controls, privacy review, legal/fairness review, domain-owner approval, and empirical validation.
