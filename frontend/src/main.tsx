@@ -1,4 +1,4 @@
-import React,{useState} from 'react'; import {createRoot} from 'react-dom/client'; import {Activity, AlertTriangle, ArrowRight, BriefcaseBusiness, CheckCircle2, FileText, Info, LayoutDashboard, RotateCcw, ShieldAlert, Sparkles, UploadCloud} from 'lucide-react'; import './styles.css';
+import React,{useState} from 'react'; import {createRoot} from 'react-dom/client'; import {Activity, AlertTriangle, ArrowRight, BriefcaseBusiness, CheckCircle2, FileText, Info, LayoutDashboard, RotateCcw, ShieldAlert, Sparkles, UploadCloud} from 'lucide-react'; import './styles.css'; import './compact.css';
 type Prediction={label:string;probabilities:Record<string,number>;experimental:boolean;validatedForHiring:boolean;humanReviewRequired:boolean;modelArtifact:string};
 const API=import.meta.env.VITE_API_BASE_URL||'http://127.0.0.1:8090';
 const label=(s:string)=>s.charAt(0).toUpperCase()+s.slice(1).toLowerCase();
